@@ -16,5 +16,5 @@ interface ActivityStreamLogger
      */
     public function getLogBetween(?string $streamId, \DateTime $from, \DateTime $to, int $limit = 100, int $offset = 0): array;
 
-    public function purgeOld(\DateTime $before = null): void;
+    public function purgeOld(?\DateTime $before = null): void;
 }
